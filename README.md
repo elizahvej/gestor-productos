@@ -1,59 +1,37 @@
-# GestorProductos
+# Gestor de Productos con Angular
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.3.1.
+Aplicación web desarrollada en Angular moderno (Standalone Components, Signals, control de flujo nativo `@if`/`@for`, modo zoneless e inyección de dependencias mediante `inject()`) para la gestión CRUD completa de un catálogo de productos conectada a la API REST `peticiones.online`.
 
-## Development server
+## Requisitos previos
 
-To start a local development server, run:
+- **Node.js** (v20 LTS o superior)
+- **npm** (incluido con Node.js)
 
-```bash
-ng serve
-```
+## Instalación y ejecución
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+1. Clonar o descargar el repositorio e instalar las dependencias:
+   ```bash
+   npm install
+   ```
+2. Iniciar el servidor de desarrollo local:
+   ```bash
+   ng serve
+   ```
+   *(También puedes usar `npm start`)*.
+3. Abrir el navegador en `http://localhost:4200`.
 
-## Code scaffolding
+## Checklist de autoevaluación
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+- [x] La URL base de la API está en environment.ts, no escrita directamente en el servicio.
+- [x] La interfaz del producto existe con el campo _id de tipo string (no number).
+- [x] Existe un servicio con los métodos del CRUD: listar, obtener por _id, crear, actualizar y eliminar.
+- [x] El cliente HTTP no aparece inyectado en ningún componente ni en ninguna página (solo en el servicio).
+- [x] El código no contiene ninguno de los patrones obsoletos enumerados en la sección «Uso de patrones modernos».
+- [x] El listado extrae los productos del campo results de la respuesta paginada.
+- [x] El listado muestra todos los productos obtenidos del backend.
+- [x] Existe una acción para crear un producto nuevo que refresca la lista al completarse.
+- [x] La ruta /producto/:id está definida con el _id string como parámetro.
+- [x] El detalle carga los datos del producto usando el _id string recibido por la ruta.
+- [x] El detalle permite editar el producto y guardar los cambios con PUT.
+- [x] El detalle permite eliminar el producto y, tras la confirmación, navega de vuelta al listado.
+- [x] Los errores de cada petición se capturan y se muestran al usuario con un mensaje entendible.
