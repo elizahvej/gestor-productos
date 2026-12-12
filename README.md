@@ -2,12 +2,18 @@
 
 Aplicación web desarrollada en Angular moderno (Standalone Components, Signals, control de flujo nativo `@if`/`@for`, modo zoneless e inyección de dependencias mediante `inject()`) para la gestión CRUD completa de un catálogo de productos conectada a la API REST `peticiones.online`.
 
+## Vista previa en vivo
+
+Puedes probar la aplicación directamente en tu navegador sin instalar dependencias locales a través de StackBlitz:
+
+- **[Abrir proyecto en vivo en StackBlitz](https://stackblitz.com/github/elizahvej/gestor-productos?file=README.md)**
+
 ## Requisitos previos
 
 - **Node.js** (v20 LTS o superior)
 - **npm** (incluido con Node.js)
 
-## Instalación y ejecución
+## Instalación y ejecución local
 
 1. Clonar o descargar el repositorio e instalar las dependencias:
    ```bash
